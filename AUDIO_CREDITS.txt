@@ -1,0 +1,61 @@
+﻿D.A.P.S. Studio — Sound library / Βιβλιοθήκη ήχων
+All sounds are published by their authors as CC0 1.0 / public domain: https://creativecommons.org/publicdomain/zero/1.0/
+Attribution is not required; it is given here with thanks. Some files were re-encoded to Ogg Vorbis.
+
+- 12 Music Loops
+    by SubspaceAudio
+    https://opengameart.org/content/12-music-loops (12)
+- 3xBlast - Free Music Pack (15 songs)
+    by 3xBlast
+    https://opengameart.org/content/3xblast-free-music-pack-15-songs (15)
+- 4 Chiptunes (Adventure)
+    by SubspaceAudio
+    https://opengameart.org/content/4-chiptunes-adventure (5)
+- 50 RPG sound effects
+    by Kenney
+    https://opengameart.org/content/50-rpg-sound-effects (12)
+- 512 Sound Effects (8-bit style)
+    by SubspaceAudio
+    https://opengameart.org/content/512-sound-effects-8-bit-style (512)
+- 7 Pop-Punk Chiptune tracks
+    by 3xBlast
+    https://opengameart.org/content/7-pop-punk-chiptune-tracks (7)
+- 8bit MonsterVania track #1
+    by HydroGene
+    https://opengameart.org/content/8bit-monstervania-track-1 (1)
+- Free Music Pack
+    by tricksntraps
+    https://opengameart.org/content/free-music-pack (7)
+- Free NES Music Pack
+    by pmiller
+    https://opengameart.org/content/free-nes-music-pack (11)
+- Glizzy Elf Forest [RPG MUSIC PACK]
+    by Zane Little Music
+    https://opengameart.org/content/glizzy-elf-forest-rpg-music-pack (5)
+- Helice Incredible Adventure ( Fantasy Disco RPG Battle Music and Midi files Pack )
+    by Loyalty Freak Music
+    https://opengameart.org/content/helice-incredible-adventure-fantasy-disco-rpg-battle-music-and-midi-files-pack (42)
+- JRPG Pack 1 Exploration
+    by SubspaceAudio
+    https://opengameart.org/content/jrpg-pack-1-exploration (6)
+- JRPG Pack 2 Towns
+    by SubspaceAudio
+    https://opengameart.org/content/jrpg-pack-2-towns (4)
+- JRPG Pack 3 Evil
+    by SubspaceAudio
+    https://opengameart.org/content/jrpg-pack-3-evil (5)
+- JRPG Pack 4 Calm
+    by SubspaceAudio
+    https://opengameart.org/content/jrpg-pack-4-calm (6)
+- JRPG Pack 5 Action
+    by SubspaceAudio
+    https://opengameart.org/content/jrpg-pack-5-action (3)
+- Pack of loopable game music
+    by obscure music
+    https://opengameart.org/content/pack-of-loopable-game-music (8)
+- RPG Sound Pack
+    by artisticdude
+    https://opengameart.org/content/rpg-sound-pack (96)
+- Superpowers assets music
+    by MedicineStorm
+    https://opengameart.org/content/superpowers-assets-music (64)
