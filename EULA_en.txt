@@ -1,0 +1,41 @@
+﻿D.A.P.S. Studio 1.0.0 — End User License Agreement (EULA)
+
+Product: D.A.P.S. Studio, version 1.0.0
+Creator and licensor: Nikolaos Pallis (Νικόλαος Πάλλης) ("we")
+Support: pallishubtheweb@gmail.com · Website: https://daps.gr
+© 2026 Nikolaos Pallis. All rights reserved.
+
+By installing or using D.A.P.S. Studio (the "Software") you accept these terms. If you do not agree, do not install it.
+
+1. License
+Version 1.0.0 is provided free of charge, with no subscription, no registration and no watermarks. The Software is licensed, not sold; the intellectual property rights in it remain with the creator. You are granted a non-exclusive, non-transferable license to install and use this version of the Software on your computers, for personal and professional purposes. Future versions or additional features may be offered under different terms.
+
+2. Your work
+Your projects, images, texts and exports are yours. We acquire no rights in them. You may use the templates, graphics and sample projects of the Software inside your own work, including commercially. You may not distribute them on their own as a collection or library. You are responsible for the rights in the material and fonts you import.
+
+3. Restrictions
+Without our written permission you may not sell, rent or redistribute the Software or its installer (you may share the link to the official download page), present it as your own product, or decompile or reverse engineer it beyond what mandatory law or third-party licenses allow. No rights to the D.A.P.S. names and logos are granted by this license.
+
+4. Third-party components
+The Software includes third-party libraries and components of the Microsoft Edge WebView2 SDK, governed by their own licenses (THIRD_PARTY_NOTICES.txt), which prevail for those components. The library sounds were published by their authors as CC0 / public domain (AUDIO_CREDITS.txt), and these terms do not limit the rights CC0 grants. The Microsoft Edge WebView2 Runtime is not part of the Software and is governed by Microsoft's terms.
+
+5. Video and audio formats
+The Software distributes no codecs of its own; it uses those provided by Windows and the WebView2 Runtime. Formats such as H.264, AAC, VP9 and Opus may be covered by third-party patents or claims. This license grants you no such rights. Commercial use or distribution of video may require a license of your own.
+
+6. Privacy
+The Software has no user account and no telemetry of its own, and your projects and settings are stored on your computer. Windows and the WebView2 Runtime are governed by Microsoft's settings and privacy statement. The download page and GitHub, which hosts the download, apply their own policies; GitHub counts downloads.
+
+7. Updates and support
+The Software does not update itself, and we promise no support or new versions. You may contact us at pallishubtheweb@gmail.com.
+
+8. No warranty
+The Software is provided free of charge "as is", without warranty, to the extent permitted by law. Keep backups of your projects (.dapscomic files).
+
+9. Limitation of liability
+To the extent permitted by law, we are not liable for indirect damages or loss of data or profit. Nothing here limits liability for intent or gross negligence, for injury to life or health, or your mandatory rights as a consumer.
+
+10. Termination
+The license ends if you breach these terms. You may end it at any time by uninstalling the Software. Your projects are kept.
+
+11. Law
+Greek law applies, without prejudice to the mandatory consumer protection of your country of residence. If the two language versions differ, the Greek text prevails.
