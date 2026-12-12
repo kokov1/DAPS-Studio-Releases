@@ -1,0 +1,2 @@
+436e66e522f71b45020f369b05cc55ed62394c70a92979591af57066f64df92e  DAPS-Studio-Setup-1.0.0-x64.exe
+52eccda0be02aa7ff735a17ea91aef7191ec8f31db2e50cf2f549541d93c8c54  DAPS-Studio-Portable-1.0.0-x64.zip
